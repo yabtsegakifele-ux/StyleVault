@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse StyleVault clothing collections across Casual, Formal, Streetwear, and Traditional fashion with live search and category filtering.">
+  <title>Collections | StyleVault</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html" aria-label="StyleVault Home">
+        Style<span>Vault</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Open navigation menu"
+      >
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="nav-menu" id="primary-navigation" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link nav-link--active" href="collections.html" aria-current="page">Collections</a></li>
+          <li><a class="nav-link" href="gallery.html">Style Gallery</a></li>
+          <li><a class="nav-link" href="journal.html">Fashion Journal</a></li>
+          <li><a class="nav-link" href="contact.html">About &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header" aria-labelledby="collections-page-heading">
+      <div class="container">
+        <span class="eyebrow">Curated Wardrobe Catalog</span>
+        <h1 id="collections-page-heading">Fashion Collections</h1>
+        <p>
+          Discover clothing edits across Casual, Formal, Streetwear, and Traditional fashion.
+          Search by collection name or garment keyword, or filter by category below.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Search and filter collections">
+      <div class="container">
+        <!-- Search & Category Filter Controls -->
+        <div class="filter-bar">
+          <div class="search-group">
+            <label for="collection-search">Search Collections</label>
+            <div class="search-input-wrap">
+              <input
+                type="search"
+                id="collection-search"
+                class="form-control"
+                placeholder="Search by name, fabric, or style (e.g., silk, linen, blazer)..."
+                autocomplete="off"
+              >
+              <button type="button" id="clear-search" class="btn btn--outline" hidden>Clear</button>
+            </div>
+          </div>
+
+          <div role="group" aria-label="Filter collections by category">
+            <div class="filter-buttons">
+              <button type="button" class="filter-btn" data-category="all" aria-pressed="true">All</button>
+              <button type="button" class="filter-btn" data-category="casual" aria-pressed="false">Casual</button>
+              <button type="button" class="filter-btn" data-category="formal" aria-pressed="false">Formal</button>
+              <button type="button" class="filter-btn" data-category="streetwear" aria-pressed="false">Streetwear</button>
+              <button type="button" class="filter-btn" data-category="traditional" aria-pressed="false">Traditional</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="results-meta">
+          <p id="results-count" aria-live="polite">Showing 8 of 8 collections (all categories)</p>
+        </div>
+
+        <!-- Collection Cards Grid -->
+        <div class="grid-3" id="collections-grid">
+          <!-- 1. Casual -->
+          <article
+            class="card collection-card"
+            data-category="casual"
+            data-title="Sunlit Linen & Knitwear"
+            data-keywords="casual linen knitwear sweater loafers daytime relaxed"
+          >
+            <div class="card__media">
+              <img
+                src="images/collection-casual.jpg"
+                alt="Model wearing an ivory ribbed knit sweater, cream linen trousers, and warm brown leather loafers"
+                width="600"
+                height="750"
+              >
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Casual</span>
+              <h2 class="card__title">Sunlit Linen &amp; Knitwear</h2>
+              <p class="card__desc">
+                Relaxed daytime tailoring uniting breathable natural fibers with soft neutral tones.
+              </p>
+              <ul class="card__list">
+                <li>Ivory ribbed fine-gauge knit</li>
+                <li>High-waisted cream linen trousers</li>
+                <li>Minimalist leather penny loafers</li>
+              </ul>
+              <div class="card__footer">
+                <a class="text-link" href="gallery.html">See matching looks in Gallery</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Casual -->
+          <article
+            class="card collection-card"
+            data-category="casual"
+            data-title="Weekend Cashmere Capsule"
+            data-keywords="casual cashmere scarf sunglasses handbag capsule weekend"
+          >
+            <div class="card__media">
+              <img
+                src="images/journal-capsule.jpg"
+                alt="Curated capsule pieces on travertine stone including an ivory cashmere sweater, structured black handbag, and silk scarf"
+                width="800"
+                height="500"
+              >
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Casual</span>
+              <h2 class="card__title">Weekend Cashmere Capsule</h2>
+              <p class="card__desc">
+                Versatile off-duty essentials built around refined textures and tonal accessories.
+              </p>
+              <ul class="card__list">
+                <li>Cream combed cashmere pullover</li>
+                <li>Champagne-gold printed silk scarf</li>
+                <li>Structured calfskin crossbody bag</li>
+              </ul>
+              <div class="card__footer">
+                <a class="text-link" href="journal.html">Read capsule styling guide</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Formal -->
+          <article
+            class="card collection-card"
+            data-category="formal"
+            data-title="Noir Evening Tailoring"
+            data-keywords="formal tuxedo blazer silk blouse gold evening gala suit"
+          >
+            <div class="card__media">
+              <img
+                src="images/collection-formal.jpg"
+                alt="Model in a tailored black double-breasted tuxedo blazer over a champagne silk blouse with gold accents"
+                width="600"
+                height="750"
+              >
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Formal</span>
+              <h2 class="card__title">Noir Evening Tailoring</h2>
+              <p class="card__desc">
+                Architectural black suiting softened by lustrous champagne silk and subtle gold hardware.
+              </p>
+              <ul class="card__list">
+                <li>Double-breasted satin-lapel blazer</li>
+                <li>Draped champagne mulberry silk shirt</li>
+                <li>Sculptural gold cuff and drop earrings</li>
+              </ul>
+              <div class="card__footer">
+                <a class="text-link" href="gallery.html">Inspect silhouette details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Formal -->
+          <article
+            class="card collection-card"
+            data-category="formal"
+            data-title="Champagne Silk Soiree"
+            data-keywords="formal champagne silk clutch evening cocktail tailored"
+          >
+            <div class="card__media">
+              <img
+                src="images/gallery-silk.jpg"
+                alt="Model wearing a tailored champagne-gold silk evening blazer and trousers holding a black leather clutch"
+                width="600"
+                height="750"
+              >
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Formal</span>
+              <h2 class="card__title">Champagne Silk Soiree</h2>
+              <p class="card__desc">
+                Fluid warm-gold tailoring balanced with crisp black accessories for formal receptions.
+              </p>
+              <ul class="card__list">
+                <li>Champagne-gold tailored silk suiting</li>
+                <li>Structured matte black envelope clutch</li>
+                <li>Warm metallic minimalist jewelry</li>
+              </ul>
+              <div class="card__footer">
+                <a class="text-link" href="gallery.html">Inspect silhouette details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Streetwear -->
+          <article
+            class="card collection-card"
+            data-category="streetwear"
+            data-title="Architectural Utility"
+            data-keywords="streetwear bomber jacket cargo trousers sneakers urban charcoal"
+          >
+            <div class="card__media">
+              <img
+                src="images/collection-streetwear.jpg"
+                alt="Model wearing an oversized charcoal bomber jacket, structured cream cargo trousers, and clean leather sneakers"
+                width="600"
+                height="750"
+              >
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Streetwear</span>
+              <h2 class="card__title">Architectural Utility</h2>
+              <p class="card__desc">
+                Clean urban proportions pairing oversized matte outerwear with tailored utility trousers.
+              </p>
+              <ul class="card__list">
+                <li>Oversized charcoal twill bomber jacket</li>
+                <li>Structured cream multi-pocket cargos</li>
+                <li>Low-profile cream leather court sneakers</li>
+              </ul>
+              <div class="card__footer">
+                <a class="text-link" href="gallery.html">See street lookbook</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Streetwear -->
+          <article
+            class="card collection-card"
+            data-category="streetwear"
+            data-title="Metropolitan Overcoat Edit"
+            data-keywords="streetwear overcoat monochrome turtleneck pleated trousers city"
+          >
+            <div class="card__media">
+              <img
+                src="images/gallery-monochrome.jpg"
+                alt="Model in a black wool overcoat layered over a cream turtleneck and pleated trousers walking past limestone pillars"
+                width="600"
+                height="750"
+              >
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Streetwear</span>
+              <h2 class="card__title">Metropolitan Overcoat Edit</h2>
+              <p class="card__desc">
+                Sharp city layering that bridges smart tailoring and relaxed street sensibility.
+              </p>
+              <ul class="card__list">
+                <li>Longline double-faced black wool coat</li>
+                <li>Fine cream merino mock-neck knit</li>
+                <li>Wide pleated charcoal trousers</li>
+              </ul>
+              <div class="card__footer">
+                <a class="text-link" href="gallery.html">See street lookbook</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Traditional -->
+          <article
+            class="card collection-card"
+            data-category="traditional"
+            data-title="Heritage Silk & Gold"
+            data-keywords="traditional heritage tunic embroidery silk ceremonial ivory obsidian"
+          >
+            <div class="card__media">
+              <img
+                src="images/collection-traditional.jpg"
+                alt="Model wearing a tailored ivory silk-blend heritage tunic with champagne gold geometric embroidery over obsidian wide-leg trousers"
+                width="600"
+                height="750"
+              >
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Traditional</span>
+              <h2 class="card__title">Heritage Silk &amp; Gold</h2>
+              <p class="card__desc">
+                Ceremonial craftsmanship expressed through geometric metallic embroidery and fluid drape.
+              </p>
+              <ul class="card__list">
+                <li>Ivory silk-blend embroidered tunic</li>
+                <li>Champagne-gold artisanal motif trim</li>
+                <li>Full-length obsidian wide-leg trousers</li>
+              </ul>
+              <div class="card__footer">
+                <a class="text-link" href="journal.html">Explore heritage styling tips</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. Traditional -->
+          <article
+            class="card collection-card"
+            data-category="traditional"
+            data-title="Atelier Bespoke Drapery"
+            data-keywords="traditional atelier bespoke tailoring cream woven textiles celebration"
+          >
+            <div class="card__media">
+              <img
+                src="images/journal-atelier.jpg"
+                alt="Two models in complementary cream and charcoal tailored garments seated in a sunlit modern atelier with fabric bolts"
+                width="800"
+                height="500"
+              >
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Traditional</span>
+              <h2 class="card__title">Atelier Bespoke Drapery</h2>
+              <p class="card__desc">
+                Custom-fitted heritage silhouettes crafted from hand-selected woven textiles and neutral hues.
+              </p>
+              <ul class="card__list">
+                <li>Structured cream ceremony jacket</li>
+                <li>Hand-loomed textured suiting cloth</li>
+                <li>Coordinated warm charcoal ensembles</li>
+              </ul>
+              <div class="card__footer">
+                <a class="text-link" href="contact.html">Inquire about styling advice</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Empty State -->
+        <div id="empty-state" class="empty-state" hidden>
+          <h2>No Matching Collections Found</h2>
+          <p>
+            Try clearing your search keyword or switching back to all fashion categories.
+          </p>
+          <button type="button" id="reset-filters" class="btn btn--primary">Reset Search &amp; Filters</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Style<span>Vault</span></p>
+          <p>
+            A web-based fashion discovery and style inspiration platform designed for exploring
+            curated collections, outfit photography, and practical styling advice.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explore Pages</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="collections.html">Collections</a></li>
+            <li><a href="gallery.html">Style Gallery</a></li>
+            <li><a href="journal.html">Fashion Journal</a></li>
+            <li><a href="contact.html">About &amp; Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Style Categories</h3>
+          <ul class="footer-links">
+            <li><a href="collections.html?category=casual">Casual Fashion</a></li>
+            <li><a href="collections.html?category=formal">Formal Tailoring</a></li>
+            <li><a href="collections.html?category=streetwear">Modern Streetwear</a></li>
+            <li><a href="collections.html?category=traditional">Traditional Heritage</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 StyleVault. Internet and Web Programming I Group Mini Project.</p>
+        <p>Built with semantic HTML5, CSS3, and Vanilla JavaScript.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/collections.js"></script>
+</body>
+</html>

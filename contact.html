@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about the StyleVault fashion discovery project mission and send styling inquiries or feedback using our validated contact form.">
+  <title>About &amp; Contact | StyleVault</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html" aria-label="StyleVault Home">
+        Style<span>Vault</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Open navigation menu"
+      >
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="nav-menu" id="primary-navigation" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="collections.html">Collections</a></li>
+          <li><a class="nav-link" href="gallery.html">Style Gallery</a></li>
+          <li><a class="nav-link" href="journal.html">Fashion Journal</a></li>
+          <li><a class="nav-link nav-link--active" href="contact.html" aria-current="page">About &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header" aria-labelledby="contact-page-heading">
+      <div class="container">
+        <span class="eyebrow">Who We Are</span>
+        <h1 id="contact-page-heading">About StyleVault &amp; Contact</h1>
+        <p>
+          Learn about the purpose behind StyleVault and reach out with styling questions,
+          collection suggestions, or academic feedback.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="About StyleVault and contact form">
+      <div class="container contact-layout">
+        <!-- About & Contact Details -->
+        <div class="info-card">
+          <span class="eyebrow">Our Mission</span>
+          <h2>Curating Clarity in Personal Style</h2>
+          <p>
+            StyleVault was created as an academic web-based fashion discovery and style
+            inspiration platform. Instead of functioning as a complex online store, it
+            focuses on visual storytelling, structured collection discovery, and practical
+            wardrobe guidance.
+          </p>
+          <p>
+            Our goal is to help visitors explore diverse fashion aesthetics—from relaxed
+            casual knitwear to evening formalwear, streetwear utility, and heritage craft—in
+            a calm, accessible editorial space.
+          </p>
+
+          <ul class="contact-details" aria-label="StyleVault contact information">
+            <li>
+              <strong>Editorial Studio</strong>
+              StyleVault Creative Collective, Academic Design Lab
+            </li>
+            <li>
+              <strong>Email</strong>
+              <a href="mailto:hello@stylevault-project.example">hello@stylevault-project.example</a>
+            </li>
+            <li>
+              <strong>Consultation Hours</strong>
+              Monday &ndash; Friday, 09:00 &ndash; 17:00
+            </li>
+            <li>
+              <strong>Academic Context</strong>
+              Internet and Web Programming I &mdash; Group Mini Project
+            </li>
+          </ul>
+        </div>
+
+        <!-- Validated Contact Form -->
+        <div class="contact-form-card">
+          <span class="eyebrow">Get in Touch</span>
+          <h2>Send a Style Inquiry</h2>
+          <p>
+            All fields marked with <span class="required-mark">*</span> are required.
+          </p>
+
+          <div
+            id="form-status"
+            class="form-status"
+            role="status"
+            aria-live="polite"
+            hidden
+          ></div>
+
+          <form id="contact-form" novalidate>
+            <div class="form-field">
+              <label for="full-name">
+                Full Name <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="text"
+                id="full-name"
+                name="fullName"
+                class="form-control"
+                placeholder="Enter your full name"
+                required
+                aria-describedby="full-name-error"
+              >
+              <span id="full-name-error" class="field-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="email-address">
+                Email Address <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="email"
+                id="email-address"
+                name="emailAddress"
+                class="form-control"
+                placeholder="you@example.com"
+                required
+                aria-describedby="email-address-error"
+              >
+              <span id="email-address-error" class="field-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="inquiry-topic">
+                Inquiry Topic <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <select
+                id="inquiry-topic"
+                name="inquiryTopic"
+                class="form-control"
+                required
+                aria-describedby="inquiry-topic-error"
+              >
+                <option value="">-- Select a topic --</option>
+                <option value="Personal Styling Advice">Personal Styling Advice</option>
+                <option value="Collection Feedback">Collection Feedback</option>
+                <option value="Fashion Journal Suggestion">Fashion Journal Suggestion</option>
+                <option value="General Project Inquiry">General Project Inquiry</option>
+              </select>
+              <span id="inquiry-topic-error" class="field-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="message-text">
+                Message <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <textarea
+                id="message-text"
+                name="messageText"
+                class="form-control"
+                rows="5"
+                placeholder="Share your styling question or feedback (minimum 10 characters)..."
+                required
+                aria-describedby="message-text-error"
+              ></textarea>
+              <span id="message-text-error" class="field-error" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary">Send Inquiry</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Style<span>Vault</span></p>
+          <p>
+            A web-based fashion discovery and style inspiration platform designed for exploring
+            curated collections, outfit photography, and practical styling advice.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explore Pages</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="collections.html">Collections</a></li>
+            <li><a href="gallery.html">Style Gallery</a></li>
+            <li><a href="journal.html">Fashion Journal</a></li>
+            <li><a href="contact.html">About &amp; Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Style Categories</h3>
+          <ul class="footer-links">
+            <li><a href="collections.html?category=casual">Casual Fashion</a></li>
+            <li><a href="collections.html?category=formal">Formal Tailoring</a></li>
+            <li><a href="collections.html?category=streetwear">Modern Streetwear</a></li>
+            <li><a href="collections.html?category=traditional">Traditional Heritage</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 StyleVault. Internet and Web Programming I Group Mini Project.</p>
+        <p>Built with semantic HTML5, CSS3, and Vanilla JavaScript.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

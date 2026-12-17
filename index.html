@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="StyleVault is a curated web-based fashion discovery and style inspiration platform featuring collections, outfit galleries, and styling guides.">
+  <title>StyleVault | Fashion Discovery &amp; Style Inspiration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html" aria-label="StyleVault Home">
+        Style<span>Vault</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Open navigation menu"
+      >
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="nav-menu" id="primary-navigation" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link nav-link--active" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="collections.html">Collections</a></li>
+          <li><a class="nav-link" href="gallery.html">Style Gallery</a></li>
+          <li><a class="nav-link" href="journal.html">Fashion Journal</a></li>
+          <li><a class="nav-link" href="contact.html">About &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">Curated Style Discovery</span>
+          <h1 id="hero-heading">Timeless Silhouettes, Effortless Personal Style.</h1>
+          <p>
+            StyleVault brings together refined clothing collections, seasonal trend insights,
+            and practical outfit inspiration to help you dress with confidence for every occasion.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="collections.html">Explore Collections</a>
+            <a class="btn btn--outline" href="gallery.html">View Style Gallery</a>
+          </div>
+        </div>
+
+        <figure class="hero-media">
+          <img
+            src="images/hero-editorial.jpg"
+            alt="Model wearing a tailored cream wool coat layered over sleek black attire with subtle champagne gold jewelry in soft architectural lighting"
+            width="1200"
+            height="750"
+          >
+          <figcaption class="hero-caption">
+            <span>Autumn / Winter Edit</span>
+            Tailored Neutrals &amp; Architectural Outerwear
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Main Website Introduction -->
+    <section class="section" aria-labelledby="intro-heading">
+      <div class="container intro-split">
+        <div>
+          <span class="eyebrow">About the Platform</span>
+          <h2 id="intro-heading">Designed for Thoughtful Wardrobe Discovery</h2>
+          <p class="lead">
+            Finding cohesive outfit ideas should feel inspiring rather than overwhelming.
+            StyleVault organizes fashion by occasion, silhouette, and texture so you can
+            understand why a look works and how to adapt it to your wardrobe.
+          </p>
+          <p>
+            Whether you are refining everyday casual staples, selecting structured formalwear,
+            or appreciating contemporary traditional tailoring, our curated pages connect visual
+            inspiration with clear styling guidance.
+          </p>
+          <a class="text-link" href="contact.html">Read our mission and project story</a>
+        </div>
+
+        <ul class="pillars-list" aria-label="StyleVault core pillars">
+          <li>
+            <strong>Curated Clothing Collections</strong>
+            Browse Casual, Formal, Streetwear, and Traditional categories with searchable garment notes.
+          </li>
+          <li>
+            <strong>Visual Outfit Lookbook</strong>
+            Inspect full editorial looks up close in our interactive gallery to study layering and proportions.
+          </li>
+          <li>
+            <strong>Actionable Styling Journal</strong>
+            Learn fabric pairing rules, capsule wardrobe principles, and seasonal color harmonies.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Featured Fashion Collections -->
+    <section class="section section--cream" aria-labelledby="collections-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Signature Edits</span>
+          <h2 id="collections-heading">Featured Fashion Collections</h2>
+          <p>
+            Explore four distinct wardrobe directions tailored to everyday ease, evening
+            refinement, urban utility, and heritage craftsmanship.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card">
+            <div class="card__media">
+              <img
+                src="images/collection-casual.jpg"
+                alt="Model wearing an ivory ribbed knit sweater, cream linen trousers, and warm brown leather loafers in a sunlit gallery"
+                width="600"
+                height="750"
+              >
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Casual</span>
+              <h3 class="card__title">Sunlit Linen &amp; Knitwear</h3>
+              <p class="card__desc">
+                Breathable relaxed trousers paired with soft ribbed knits for effortless daytime poise.
+              </p>
+              <div class="card__footer">
+                <a class="text-link" href="collections.html?category=casual">Explore Casual Edit</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <img
+                src="images/collection-formal.jpg"
+                alt="Model in a tailored black double-breasted tuxedo blazer over a champagne silk blouse with gold jewelry"
+                width="600"
+                height="750"
+              >
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Formal</span>
+              <h3 class="card__title">Noir Evening Tailoring</h3>
+              <p class="card__desc">
+                Sharp peak lapels, lustrous champagne silk, and balanced proportion for formal events.
+              </p>
+              <div class="card__footer">
+                <a class="text-link" href="collections.html?category=formal">Explore Formal Edit</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <img
+                src="images/collection-streetwear.jpg"
+                alt="Model wearing an oversized matte charcoal bomber jacket, cream cargo trousers, and clean leather sneakers on a stone terrace"
+                width="600"
+                height="750"
+              >
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Streetwear</span>
+              <h3 class="card__title">Architectural Utility</h3>
+              <p class="card__desc">
+                Structured outerwear, tonal cargo silhouettes, and crisp minimalist sneakers for city movement.
+              </p>
+              <div class="card__footer">
+                <a class="text-link" href="collections.html?category=streetwear">Explore Streetwear Edit</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <img
+                src="images/collection-traditional.jpg"
+                alt="Model wearing an ivory silk-blend heritage tunic with champagne gold geometric embroidery over wide-leg obsidian trousers"
+                width="600"
+                height="750"
+              >
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Traditional</span>
+              <h3 class="card__title">Heritage Silk &amp; Gold</h3>
+              <p class="card__desc">
+                Artisanal embroidery and fluid heritage silhouettes reimagined for contemporary celebrations.
+              </p>
+              <div class="card__footer">
+                <a class="text-link" href="collections.html?category=traditional">Explore Traditional Edit</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trending Fashion Highlights -->
+    <section class="section section--dark" aria-labelledby="trends-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Seasonal Signals</span>
+          <h2 id="trends-heading">Trending Fashion Highlights</h2>
+          <p>
+            Three defining directions shaping contemporary wardrobes this season.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="trend-card">
+            <span class="trend-card__num">01</span>
+            <h3>Quiet Monochrome Layering</h3>
+            <p>
+              Pairing matte wool coats with fine cream knitwear creates visual depth through texture
+              rather than loud prints.
+            </p>
+          </article>
+
+          <article class="trend-card">
+            <span class="trend-card__num">02</span>
+            <h3>Champagne Silk Accents</h3>
+            <p>
+              Soft metallic neutrals illuminate evening tailoring and bring warmth to structured
+              obsidian and charcoal suiting.
+            </p>
+          </article>
+
+          <article class="trend-card">
+            <span class="trend-card__num">03</span>
+            <h3>Modern Heritage Craft</h3>
+            <p>
+              Embroidered tunics and hand-finished trims blend cultural identity seamlessly with
+              relaxed wide-leg tailoring.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fashion Inspiration Section -->
+    <section class="section" aria-labelledby="inspiration-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Style Inspiration</span>
+          <h2 id="inspiration-heading">From Lookbook to Everyday Outfit</h2>
+          <p>
+            Pair visual outfit references with practical editorial notes to build a versatile
+            wardrobe you genuinely enjoy wearing.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <div class="card__media">
+              <img
+                src="images/gallery-monochrome.jpg"
+                alt="Model in a tailored black wool overcoat over a cream turtleneck and pleated trousers walking past limestone pillars"
+                width="800"
+                height="600"
+              >
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Style Gallery</span>
+              <h3 class="card__title">Examine Full Outfit Proportions</h3>
+              <p class="card__desc">
+                Open any look in our interactive gallery to inspect silhouettes, fabric drape,
+                and styling takeaways in full view.
+              </p>
+              <div class="card__footer">
+                <a class="text-link" href="gallery.html">Browse the Style Gallery</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <img
+                src="images/journal-capsule.jpg"
+                alt="Flat-lay on cream travertine showing an ivory cashmere sweater, structured black leather handbag, champagne silk scarf, and sunglasses"
+                width="800"
+                height="600"
+              >
+            </div>
+            <div class="card__body">
+              <span class="card__tag">Fashion Journal</span>
+              <h3 class="card__title">Master the Capsule Wardrobe</h3>
+              <p class="card__desc">
+                Read our Fashion Journal for color pairing formulas, accessory balance tips, and
+                seasonal garment care essentials.
+              </p>
+              <div class="card__footer">
+                <a class="text-link" href="journal.html">Read Fashion Journal Articles</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section section--cream" aria-label="Explore more of StyleVault">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-banner__text">
+            <span class="eyebrow">Continue Exploring</span>
+            <h2>Have a Styling Question or Feedback?</h2>
+            <p>
+              Filter our full collection catalog or reach out to the StyleVault editorial team
+              with your style inquiries.
+            </p>
+          </div>
+          <div class="cta-banner__actions">
+            <a class="btn btn--primary" href="collections.html">Search Collections</a>
+            <a class="btn btn--gold" href="contact.html">Contact StyleVault</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Style<span>Vault</span></p>
+          <p>
+            A web-based fashion discovery and style inspiration platform designed for exploring
+            curated collections, outfit photography, and practical styling advice.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explore Pages</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="collections.html">Collections</a></li>
+            <li><a href="gallery.html">Style Gallery</a></li>
+            <li><a href="journal.html">Fashion Journal</a></li>
+            <li><a href="contact.html">About &amp; Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Style Categories</h3>
+          <ul class="footer-links">
+            <li><a href="collections.html?category=casual">Casual Fashion</a></li>
+            <li><a href="collections.html?category=formal">Formal Tailoring</a></li>
+            <li><a href="collections.html?category=streetwear">Modern Streetwear</a></li>
+            <li><a href="collections.html?category=traditional">Traditional Heritage</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 StyleVault. Internet and Web Programming I Group Mini Project.</p>
+        <p>Built with semantic HTML5, CSS3, and Vanilla JavaScript.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

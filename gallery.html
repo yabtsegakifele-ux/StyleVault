@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the StyleVault Style Gallery featuring editorial outfit photography across Casual, Formal, Streetwear, and Traditional looks.">
+  <title>Style Gallery | StyleVault</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-logo" href="index.html" aria-label="StyleVault Home">
+        Style<span>Vault</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Open navigation menu"
+      >
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="nav-menu" id="primary-navigation" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="collections.html">Collections</a></li>
+          <li><a class="nav-link nav-link--active" href="gallery.html" aria-current="page">Style Gallery</a></li>
+          <li><a class="nav-link" href="journal.html">Fashion Journal</a></li>
+          <li><a class="nav-link" href="contact.html">About &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header" aria-labelledby="gallery-page-heading">
+      <div class="container">
+        <span class="eyebrow">Visual Lookbook</span>
+        <h1 id="gallery-page-heading">Style Gallery</h1>
+        <p>
+          Browse curated outfit photography across key style categories. Select any photograph
+          to inspect the full look, garment pairing notes, and styling guidance.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Outfit lookbook gallery">
+      <div class="container">
+        <!-- Category Filters for Gallery -->
+        <div class="filter-bar">
+          <div>
+            <h2 style="font-size: 1.25rem; margin-bottom: 0.25rem;">Filter by Outfit Category</h2>
+            <p style="margin: 0; font-size: 0.9rem;">Click any look card to open the interactive close-up viewer.</p>
+          </div>
+          <div class="filter-buttons" role="group" aria-label="Gallery category filter">
+            <button type="button" class="filter-btn gallery-filter-btn" data-category="all" aria-pressed="true">All Looks</button>
+            <button type="button" class="filter-btn gallery-filter-btn" data-category="casual" aria-pressed="false">Casual</button>
+            <button type="button" class="filter-btn gallery-filter-btn" data-category="formal" aria-pressed="false">Formal</button>
+            <button type="button" class="filter-btn gallery-filter-btn" data-category="streetwear" aria-pressed="false">Streetwear</button>
+            <button type="button" class="filter-btn gallery-filter-btn" data-category="traditional" aria-pressed="false">Traditional</button>
+          </div>
+        </div>
+
+        <!-- Responsive Lookbook Grid -->
+        <div class="gallery-grid">
+          <figure class="gallery-item" data-category="casual">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-category="Casual"
+              data-title="Ivory Ribbed Knit &amp; Linen"
+              data-description="A relaxed daytime look pairing a textured ivory sweater with breathable cream linen trousers and warm leather loafers."
+              data-tip="Tuck the front hem slightly to define the waist without losing relaxed drape."
+            >
+              <img
+                class="gallery-trigger__img"
+                src="images/collection-casual.jpg"
+                alt="Full-length editorial portrait of a model in an ivory ribbed knit sweater, cream linen trousers, and warm brown leather loafers"
+                width="600"
+                height="750"
+              >
+              <figcaption class="gallery-item__caption">
+                <div>
+                  <span class="gallery-item__cat">Casual</span>
+                  <span class="gallery-item__title">Ivory Knit &amp; Linen</span>
+                </div>
+                <span class="gallery-item__action">View Look</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item" data-category="formal">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-category="Formal"
+              data-title="Double-Breasted Satin Tuxedo"
+              data-description="Sharp obsidian wool suiting with satin peak lapels layered over a champagne silk blouse and subtle gold jewelry."
+              data-tip="Keep hardware consistent in warm gold to complement champagne silk undertones."
+            >
+              <img
+                class="gallery-trigger__img"
+                src="images/collection-formal.jpg"
+                alt="Formal portrait of a model wearing a black double-breasted tuxedo blazer with satin peak lapels over a champagne silk blouse"
+                width="600"
+                height="750"
+              >
+              <figcaption class="gallery-item__caption">
+                <div>
+                  <span class="gallery-item__cat">Formal</span>
+                  <span class="gallery-item__title">Satin Tuxedo Edit</span>
+                </div>
+                <span class="gallery-item__action">View Look</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item" data-category="streetwear">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-category="Streetwear"
+              data-title="Charcoal Bomber &amp; Cream Cargo"
+              data-description="An architectural urban outfit contrasting an oversized matte charcoal bomber jacket with crisp cream cargo trousers and leather sneakers."
+              data-tip="Balance voluminous outerwear with clean, monochrome footwear."
+            >
+              <img
+                class="gallery-trigger__img"
+                src="images/collection-streetwear.jpg"
+                alt="Streetwear look featuring an oversized charcoal bomber jacket, structured cream cargo trousers, and minimalist leather sneakers"
+                width="600"
+                height="750"
+              >
+              <figcaption class="gallery-item__caption">
+                <div>
+                  <span class="gallery-item__cat">Streetwear</span>
+                  <span class="gallery-item__title">Architectural Utility</span>
+                </div>
+                <span class="gallery-item__action">View Look</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item" data-category="traditional">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-category="Traditional"
+              data-title="Embroidered Heritage Silk Tunic"
+              data-description="An ivory silk-blend tunic adorned with champagne-gold geometric embroidery paired with fluid obsidian wide-leg trousers."
+              data-tip="Let intricate neckline embroidery replace heavy statement necklaces for a cleaner finish."
+            >
+              <img
+                class="gallery-trigger__img"
+                src="images/collection-traditional.jpg"
+                alt="Model in a tailored ivory silk-blend tunic with champagne-gold geometric embroidery paired with wide-leg obsidian trousers"
+                width="600"
+                height="750"
+              >
+              <figcaption class="gallery-item__caption">
+                <div>
+                  <span class="gallery-item__cat">Traditional</span>
+                  <span class="gallery-item__title">Heritage Silk &amp; Gold</span>
+                </div>
+                <span class="gallery-item__action">View Look</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item" data-category="streetwear">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-category="Streetwear"
+              data-title="Monochrome Overcoat Layering"
+              data-description="A tailored black wool overcoat worn over a cream turtleneck and pleated trousers for crisp metropolitan mornings."
+              data-tip="Contrast matte wool outerwear with fine-knit cream layers near the face to brighten the silhouette."
+            >
+              <img
+                class="gallery-trigger__img"
+                src="images/gallery-monochrome.jpg"
+                alt="Model walking past limestone pillars in a black wool overcoat layered over a cream turtleneck and pleated trousers"
+                width="600"
+                height="750"
+              >
+              <figcaption class="gallery-item__caption">
+                <div>
+                  <span class="gallery-item__cat">Streetwear</span>
+                  <span class="gallery-item__title">Monochrome Overcoat</span>
+                </div>
+                <span class="gallery-item__action">View Look</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item" data-category="formal">
+            <button
+              type="button"
+              class="gallery-trigger"
+              data-category="Formal"
+              data-title="Champagne Silk Evening Suit"
+              data-description="Warm metallic champagne-gold tailoring anchored by a structured black leather envelope clutch and minimalist drop earrings."
+              data-tip="Anchor light-toned silk suiting with a single high-contrast black accessory."
+            >
+              <img
+                class="gallery-trigger__img"
+                src="images/gallery-silk.jpg"
+                alt="Mid-shot of a model in a tailored champagne-gold silk evening suit holding a structured black leather clutch"
+                width="600"
+                height="750"
+              >
+              <figcaption class="gallery-item__caption">
+                <div>
+                  <span class="gallery-item__cat">Formal</span>
+                  <span class="gallery-item__title">Champagne Evening Suit</span>
+                </div>
+                <span class="gallery-item__action">View Look</span>
+              </figcaption>
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive Lightbox Modal -->
+  <div
+    id="gallery-modal"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-dialog">
+      <button
+        type="button"
+        id="modal-close"
+        class="modal-close"
+        aria-label="Close outfit preview"
+      >&times;</button>
+
+      <div class="modal-media">
+        <img id="modal-image" src="images/collection-casual.jpg" alt="">
+      </div>
+
+      <div class="modal-content">
+        <div>
+          <span id="modal-category" class="eyebrow">Category</span>
+          <h2 id="modal-title">Outfit Title</h2>
+          <p id="modal-description"></p>
+          <div class="tips-box">
+            <h4>Styling Note</h4>
+            <p id="modal-tip" style="margin: 0;"></p>
+          </div>
+        </div>
+
+        <div class="modal-nav">
+          <button type="button" id="modal-prev" class="btn btn--outline">Previous Look</button>
+          <button type="button" id="modal-next" class="btn btn--primary">Next Look</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Style<span>Vault</span></p>
+          <p>
+            A web-based fashion discovery and style inspiration platform designed for exploring
+            curated collections, outfit photography, and practical styling advice.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explore Pages</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="collections.html">Collections</a></li>
+            <li><a href="gallery.html">Style Gallery</a></li>
+            <li><a href="journal.html">Fashion Journal</a></li>
+            <li><a href="contact.html">About &amp; Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Style Categories</h3>
+          <ul class="footer-links">
+            <li><a href="collections.html?category=casual">Casual Fashion</a></li>
+            <li><a href="collections.html?category=formal">Formal Tailoring</a></li>
+            <li><a href="collections.html?category=streetwear">Modern Streetwear</a></li>
+            <li><a href="collections.html?category=traditional">Traditional Heritage</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 StyleVault. Internet and Web Programming I Group Mini Project.</p>
+        <p>Built with semantic HTML5, CSS3, and Vanilla JavaScript.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>
